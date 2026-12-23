@@ -1,0 +1,5 @@
+# Backups of a real closet
+closet-backup-*.json
+.DS_Store
+.claude/
+node_modules/
